@@ -1,0 +1,64 @@
+body {
+    background-color: #f0f2f5;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.card {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 450px;
+}
+
+h1 { color: #1a1a1a; font-size: 1.5rem; margin-bottom: 1.5rem; text-align: center; }
+
+.input-area {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+button:hover { background-color: #0056b3; }
+
+.result-item {
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    font-weight: 500;
+    border-left: 4px solid transparent;
+}
+
+.success {
+    background-color: #e6fffa;
+    color: #234e52;
+    border-left-color: #38b2ac;
+}
+
+.fail {
+    background-color: #fff5f5;
+    color: #742a2a;
+    border-left-color: #f56565;
+}
